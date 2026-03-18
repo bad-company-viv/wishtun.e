@@ -1,8 +1,7 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { AnimatePresence,motion } from "framer-motion";
 import { Phone, X, Send, CheckCircle } from "lucide-react";
-import { useCart } from "../context/CartContext";
 
 // Discovery call form (popup)
 const DiscoveryCallModal = ({ onClose }) => {
@@ -18,7 +17,7 @@ const DiscoveryCallModal = ({ onClose }) => {
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
       e.email = "Enter a valid email address.";
     }
-    if (form.phone.trim() && !/^\+?[\d\s\-]{7,15}$/.test(form.phone)) {
+    if (form.phone.trim() && !/^\+?[\d\s-]{7,15}$/.test(form.phone)) {
       e.phone = "Enter a valid phone number.";
     }
     return e;
@@ -162,8 +161,13 @@ const Navbar = () => {
     return () => document.removeEventListener("openDiscoveryForm", openModal);
   }, []);
 
+  // Close modal on route change
+  const prevLocation = useRef(location);
   useEffect(() => {
-    setShowModal(false);
+    if (prevLocation.current !== location) {
+      setShowModal(false);
+      prevLocation.current = location;
+    }
   }, [location]);
 
   // Lock scroll when modal is open

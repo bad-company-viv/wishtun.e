@@ -295,11 +295,11 @@ const OTOPage = () => {
           <div className="mt-12 flex flex-col items-center gap-3">
             <div className="flex -space-x-3">
               {[
-                "/images/testimonials/priya-k.jpeg", // Using your uploaded images
-                "/images/testimonials/shreya-m.jpeg",
-                "/images/testimonials/ananya-r.jpeg",
-                "/images/testimonials/priya-k.jpeg", // Repeating for 5 avatars
-                "/images/testimonials/shreya-m.jpeg"
+                "/testimonials/1.jpeg",
+                "/testimonials/2.jpeg",
+                "/testimonials/3.jpeg",
+                "/testimonials/1.jpeg",
+                "/testimonials/2.jpeg"
               ].map((url, i) => (
                 <img key={i} src={url} className="w-11 h-11 rounded-full border-4 border-white object-cover shadow-md" alt={`User ${i}`} />
               ))}

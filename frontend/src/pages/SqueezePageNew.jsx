@@ -231,11 +231,11 @@ const SqueezePage = () => {
               </div>
               <div className="flex -space-x-2">
                 {[
-                  "/images/testimonials/priya-k.jpeg", // Using your uploaded images
-                  "/images/testimonials/shreya-m.jpeg",
-                  "/images/testimonials/ananya-r.jpeg",
-                  "/images/testimonials/priya-k.jpeg", // Repeating for 5 avatars
-                  "/images/testimonials/shreya-m.jpeg"
+                  "/testimonials/1.jpeg",
+                  "/testimonials/2.jpeg",
+                  "/testimonials/3.jpeg",
+                  "/testimonials/1.jpeg",
+                  "/testimonials/2.jpeg"
                 ].map((url, i) => (
                   <img key={i} src={url} className="w-8 h-8 rounded-full border-2 border-white object-cover" alt={`User ${i}`} />
                 ))}

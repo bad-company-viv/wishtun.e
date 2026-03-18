@@ -34,7 +34,6 @@ import {
   ScrollText,
 } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import { useCart } from "../context/CartContext";
 
 
 
@@ -728,21 +727,21 @@ const ExperienceStoriesSection = () => {
       text: "I approached this skeptically, I'm not someone who believes in anything unproven. But the psychology behind it made sense. After 3 weeks of consistent listening, my anxiety baseline genuinely shifted. I feel calmer without trying.",
       name: "Priya K.",
       location: "Bangalore",
-      img: "/testimonials/priya-k.jpeg", // Updated to .jpeg extension
+      img: "/testimonials/1.jpeg",
       tag: "21 day journey"
     },
     {
       text: "I'm a psychology student, so when Ria explained the subconscious mechanism behind the music, I was genuinely impressed. The layering is real, you can feel the shift without consciously hearing it. This is genuinely different from everything else.",
       name: "Rahul.",
       location: "Delhi",
-      img: "/testimonials/rahul.jpeg", // Updated to .jpeg extension
+      img: "/testimonials/2.jpeg",
       tag: "Sleep Mixtape"
     },
     {
       text: "A month of listening and I've stopped waking up with that familiar sense of dread. I don't know exactly how to explain it, but something fundamental has changed. I'm more decisive, less reactive. Highly recommend starting with the free track.",
       name: "Ananya R.",
       location: "Mumbai",
-      img: "/testimonials/ananya-r.jpeg", // Updated to .jpeg extension
+      img: "/testimonials/3.jpeg",
       tag: "Free track → Sleep Mixtape"
     },
   ];
@@ -773,7 +772,7 @@ const ExperienceStoriesSection = () => {
               <div className="text-purple-200 text-6xl font-serif leading-none mb-4">"</div>
               <p className="text-gray-700 italic text-base leading-relaxed mb-8 font-light">{story.text}</p>
               <div className="flex items-center gap-5">
-                <img src={story.img} className="w-14 h-14 rounded-full border-2 border-purple-200 shadow-md" alt={story.name} />
+                <img src={story.img} className="w-20 h-20 rounded-full border-2 border-purple-200 shadow-md object-cover" alt={story.name} />
                 <div>
                   <p className="font-bold text-gray-900 text-lg">{story.name}</p>
                   <p className="text-xs uppercase text-purple-600 font-bold tracking-widest">{story.location}</p>
