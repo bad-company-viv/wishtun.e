@@ -17,14 +17,14 @@ const ManifestationPage = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        
+
         if (!selectedPurpose) {
             alert('Please select what you want to manifest');
             return;
         }
 
         // Redirect to external checkout page
-        window.open("https://riagupta.com/product/sleep-mixtape/", "_blank");
+        window.location.href = "https://app.wishtune.com/shop/sleep";
     };
 
     return (
@@ -76,11 +76,10 @@ const ManifestationPage = () => {
                                     {purposeOptions.map((purpose) => (
                                         <label
                                             key={purpose.id}
-                                            className={`flex items-center gap-4 p-4 rounded-xl cursor-pointer transition-all duration-200 ${
-                                                selectedPurpose === purpose.id
+                                            className={`flex items-center gap-4 p-4 rounded-xl cursor-pointer transition-all duration-200 ${selectedPurpose === purpose.id
                                                     ? 'bg-purple-50 border-2 border-purple-200'
                                                     : 'bg-gray-50 border-2 border-transparent hover:bg-purple-50 hover:border-purple-100'
-                                            }`}
+                                                }`}
                                         >
                                             <input
                                                 type="radio"
@@ -90,11 +89,10 @@ const ManifestationPage = () => {
                                                 onChange={(e) => setSelectedPurpose(e.target.value)}
                                                 className="sr-only"
                                             />
-                                            <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${
-                                                selectedPurpose === purpose.id
+                                            <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${selectedPurpose === purpose.id
                                                     ? 'border-purple-600 bg-purple-600'
                                                     : 'border-gray-300'
-                                            }`}>
+                                                }`}>
                                                 {selectedPurpose === purpose.id && (
                                                     <Check size={12} className="text-white" />
                                                 )}
@@ -117,7 +115,7 @@ const ManifestationPage = () => {
                                     {selectedPurpose ? 'CONTINUE TO PAYMENT' : 'SELECT YOUR INTENTION ABOVE'}
                                     {selectedPurpose && <ArrowRight className="w-6 h-6" />}
                                 </motion.button>
-                                
+
                                 <p className="text-gray-400 text-[10px] font-black uppercase tracking-[0.2em] text-center mt-4">
                                     INSTANT DIGITAL DELIVERY • ONE-TIME PAYMENT
                                 </p>
