@@ -107,7 +107,7 @@ const OTOPage = () => {
   const navigate = useNavigate();
 
   const handleAcceptOffer = () => {
-    window.open("https://riagupta.com/product/sleep-mixtape/", "_blank");
+    window.open("https://wishtune.com/shop/sleep", "_blank");
   };
 
   return (

@@ -24,7 +24,7 @@ const ManifestationPage = () => {
         }
 
         // Redirect to external checkout page
-        window.location.href = "https://app.wishtune.com/shop/sleep";
+        window.location.href = "https://wishtune.com/shop/sleep";
     };
 
     return (
@@ -77,8 +77,8 @@ const ManifestationPage = () => {
                                         <label
                                             key={purpose.id}
                                             className={`flex items-center gap-4 p-4 rounded-xl cursor-pointer transition-all duration-200 ${selectedPurpose === purpose.id
-                                                    ? 'bg-purple-50 border-2 border-purple-200'
-                                                    : 'bg-gray-50 border-2 border-transparent hover:bg-purple-50 hover:border-purple-100'
+                                                ? 'bg-purple-50 border-2 border-purple-200'
+                                                : 'bg-gray-50 border-2 border-transparent hover:bg-purple-50 hover:border-purple-100'
                                                 }`}
                                         >
                                             <input
@@ -90,8 +90,8 @@ const ManifestationPage = () => {
                                                 className="sr-only"
                                             />
                                             <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${selectedPurpose === purpose.id
-                                                    ? 'border-purple-600 bg-purple-600'
-                                                    : 'border-gray-300'
+                                                ? 'border-purple-600 bg-purple-600'
+                                                : 'border-gray-300'
                                                 }`}>
                                                 {selectedPurpose === purpose.id && (
                                                     <Check size={12} className="text-white" />
